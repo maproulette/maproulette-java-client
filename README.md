@@ -6,6 +6,9 @@
 
 The MapRoulette Java Client is a java library that makes it easy to create Projects, Challenges and Tasks. This library focuses primarily on creation, and does not currently implement any other API endpoints.
 
+> [!WARNING]
+> This client SDK is no longer maintained, and is not compatible with current versions of the MapRoulette API.
+
 ### Contributing
 
 For contributing guidelines see [CONTRIBUTING.md](CONTRIBUTING.md). These guidelines are essential for anyone providing code contributions.
